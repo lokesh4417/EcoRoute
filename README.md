@@ -136,9 +136,7 @@ The project has been pushed to GitHub. Cloud deployment and production configura
 ## 👥 Project Team
 
 - **G. Lokesh** — Team Member
-- **N. Govedhan** — Team Member
-- **A. Chatinaya** — Team Member
-
+  
 ## 📄 License
 
 A license has not yet been specified. Add an appropriate license if required by the project guidelines.
